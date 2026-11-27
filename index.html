@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100d14">
+  <title>Little Hearts — A Birthday Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Little Hearts home">♡ <span>little hearts</span></a>
+      <p class="made-for">MADE FOR FARHANA <span>✦</span></p>
+    </header>
+
+    <section class="game-panel" aria-labelledby="gameTitle">
+      <div class="eyebrow"><span class="eyebrow-line"></span> A LITTLE BIRTHDAY CHALLENGE <span class="eyebrow-line"></span></div>
+      <h1 id="gameTitle">little<br><span>hearts.</span></h1>
+      <p class="intro">Match all six pairs to unlock one more surprise.</p>
+
+      <div class="stats" aria-live="polite">
+        <div class="stat"><span>Moves</span><strong id="moves">0</strong></div>
+        <div class="stat"><span>Pairs</span><strong id="pairs">0 / 6</strong></div>
+        <div class="stat"><span>Time</span><strong id="timer">00:00</strong></div>
+      </div>
+
+      <div class="progress-track" aria-label="Game progress">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+
+      <div class="game-board" id="gameBoard" aria-label="Memory matching game"></div>
+
+      <div class="controls">
+        <button class="secondary-btn" id="restartBtn" type="button">↻ Restart</button>
+        <p id="hint" class="hint" aria-live="polite">Take your time, Farhana. You’ve got this ♡</p>
+      </div>
+
+      <section class="win-card" id="winCard" hidden>
+        <div class="win-sparkle">✧</div>
+        <p class="win-kicker">YOU DID IT!</p>
+        <h2>Every heart found its match.</h2>
+        <p id="winSummary">You matched all six pairs!</p>
+        <p class="win-message">And just like these little pairs, some things are simply meant to find each other. ♡</p>
+        <button class="primary-btn" id="playAgainBtn" type="button">Play again</button>
+      </section>
+      <footer>one little game, made with lots of love <span>♡</span></footer>
+    </section>
+  </main>
+</body>
+</html>
