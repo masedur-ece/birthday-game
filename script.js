@@ -1,4 +1,4 @@
-// Little Hearts — a simple memory game for Farhana.
+// Little Hearts — a simple memory matching game.
 const symbols = ["✧", "♡", "❀", "∞", "☼", "☆"];
 
 const board = document.getElementById("gameBoard");
@@ -98,7 +98,7 @@ function flipCard(card) {
         card.setAttribute("aria-label", "Hidden card");
       });
       resetTurn();
-      hint.textContent = "Take your time, Farhana. You’ve got this ♡";
+      hint.textContent = "Take your time. You’ve got this ♡";
     }, 850);
   }
 }
@@ -126,7 +126,7 @@ function startGame() {
   seconds = 0;
   started = false;
   timerLabel.textContent = "00:00";
-  hint.textContent = "Take your time, Farhana. You’ve got this ♡";
+  hint.textContent = "Take your time. You’ve got this ♡";
   winCard.hidden = true;
   board.innerHTML = "";
 
